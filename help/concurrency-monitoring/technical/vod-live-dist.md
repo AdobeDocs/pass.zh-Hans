@@ -4,11 +4,9 @@ description: 如何在并发监控中区分VOD和实时内容
 exl-id: 51ba686a-7c1f-4403-9e8e-cd247bf9e345
 source-git-commit: ed340643e807d786638d59f9bf07d73b7f909a72
 workflow-type: tm+mt
-source-wordcount: '221'
+source-wordcount: '226'
 ht-degree: 0%
-
 ---
-
 # 方法：在并发监控中区分VOD和实时内容 {#dist-vod-live}
 
 **问：**&#x200B;并发监控服务能否区分正在播放的内容类型（实时内容与点播视频）？
